@@ -11,6 +11,6 @@
 * Retirada dos campos de login/senha que eram atrelados a autenticação do geoserver;
 * Mudança nas imagens dos ícones.
 
-#Página referente ao ClientID/Secret do github -
+#Página referente a API do github -
 
 https://github.com/settings/applications/204135
